@@ -31,7 +31,7 @@ Once you save, now we will treat this `Managed Identities` as an account which m
 
 Now we go to GitHub Repository to configure the GitHub Action workflow.
 
-1. In the repository, go to `Settings`. Find `Security` > 'Scretes and variables` > `Actions`
+1. In the repository, go to `Settings`. Find `Security` > `Scretes and variables` > `Actions`
 2. Create the following Repository secretes 
   - `AZURE_CLIENT_ID`: 
   - `AZURE_SUBSCRIPTION_ID`
