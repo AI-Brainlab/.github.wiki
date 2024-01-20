@@ -33,10 +33,12 @@ Now we go to GitHub Repository to configure the GitHub Action workflow.
 
 1. In the repository, go to `Settings`. Find `Security` > `Scretes and variables` > `Actions`
 2. Create the following Repository secretes 
-  - `AZURE_CLIENT_ID`: 
-  - `AZURE_SUBSCRIPTION_ID`
-  - `AZURE_TENANT_ID`:
-  - `REGISTRY_NAME`. 
+  - `AZURE_CLIENT_ID`: The `Client ID` of the managed identity
+  - `AZURE_SUBSCRIPTION_ID`: The `Subscription ID` of the managed identity
+  - `AZURE_TENANT_ID`: The `Tenant ID` which is the ID of Azure Active Directory
+3. Create or Copy the login example from [here](https://github.com/AI-Brainlab/.github/blob/main/workflow-templates/login-azure-identity.yml) (if we pay for GitHub Organization or use a public repository, you can select a template within the `Actions` menu)
+4. Once pushed, try to run the Action and see if it works.
 
+Good Luck!!!!!
 
 
