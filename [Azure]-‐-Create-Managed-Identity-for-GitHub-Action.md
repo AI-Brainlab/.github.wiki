@@ -42,3 +42,7 @@ Now we go to GitHub Repository to configure the GitHub Action workflow.
 Good Luck!!!!!
 
 
+## Reference
+
+- https://github.com/marketplace/actions/azure-login
+
