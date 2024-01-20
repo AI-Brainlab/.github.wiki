@@ -1,0 +1,1 @@
+Source https://github.com/marketplace/actions/azure-login
