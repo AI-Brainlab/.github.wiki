@@ -1,0 +1,1 @@
+In order to login to the Azure You have to use Managed Identity in Azure
