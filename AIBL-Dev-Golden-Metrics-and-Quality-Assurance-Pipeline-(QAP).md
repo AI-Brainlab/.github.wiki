@@ -39,7 +39,7 @@
     - ESG Report Architecture
     - Long term plan of architecture
 
-## Process Revision:
+## Process Revision
 
 Start logging time from today - do “mindful” working - work smart, not only work hard
 
@@ -50,7 +50,7 @@ Start logging time from today - do “mindful” working - work smart, not only 
 - Is properly reviewed by at least two random people in the team before going to “Done”
 - Have actual time logged
 
-### Golden metrics:
+### Golden metrics
 - Average team burn down rate per day and per sprint
     - Number of story point in the “Done” lane / Total story points
 - Average each person burn down rate per day and per sprint
