@@ -67,8 +67,7 @@ Start logging time from today - do “mindful” working - work smart, not only 
 - Golden metrics (only Sitthiwat)
 - Which card did not follow QAP (only Sitthiwat)
 
-
-### Every Tuesday and Thursday
+### Thursday
 - 9am - 9:30 
     - look at the cards together
     - Update priorities if any
