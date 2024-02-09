@@ -26,7 +26,7 @@
 - Average each person burn down rate per day and per sprint
     - Number of story point in the “Done” lane / Total story points of that person
 - Average new card spawn within the sprint. (Tell us whether we plan well)
-- Average time spent per card. (Tell us the quality of cards)
+- Average actual time spent per card. (Tell us the quality of cards)
 - Average go-back-from-review rate (Tell us our quality of development)
 
 ## Current Priorities
