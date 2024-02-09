@@ -15,7 +15,7 @@
 
 ## Priorities
 - ESG Report 1st;  Model Building 1st; ChatData 2nd
-- Sitthiwat: 
+- Sitthiwat
     - ESG person to contact
     - Come up with mockup
     - Come up with complete business flow
