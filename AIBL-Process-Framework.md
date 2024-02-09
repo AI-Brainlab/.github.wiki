@@ -16,6 +16,8 @@
     - They cannot revise estimated hours once sprint starts
     - 1 story point mean 8 hours
 - Is properly reviewed by at least two random people in the team before going to “Done”
+    - Convert this into issue and then the reviewers give comment
+    - Reviewers SHOULD put this back into in-progress lane
 - Have actual time logged
 
 ## Golden metrics
