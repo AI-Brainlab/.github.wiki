@@ -11,7 +11,23 @@
     - Architectures
     - Infrastructures
 
-## Priorities
+## QAP
+- Each card has “Done Criteria” and “Estimated Hours to Complete”
+    - They cannot revise estimated hours once sprint starts
+    - 1 story point mean 8 hours
+- Is properly reviewed by at least two random people in the team before going to “Done”
+- Have actual time logged
+
+## Golden metrics
+- Average team burn down rate per day and per sprint
+    - Number of story point in the “Done” lane / Total story points
+- Average each person burn down rate per day and per sprint
+    - Number of story point in the “Done” lane / Total story points of that person
+- Average new card spawn within the sprint. (Tell us whether we plan well)
+- Average time spent per card. (Tell us the quality of cards)
+- Average go-back-from-review rate (Tell us our quality of development)
+
+## Current Priorities
 - ESG Report 1st;  Model Building 1st; ChatData 2nd
 - Sitthiwat
     - ESG person to contact
@@ -40,22 +56,6 @@
 ## Process Revision
 
 Start logging time from today - do “mindful” working - work smart, not only work hard
-
-### QAP
-- Each card has “Done Criteria” and “Estimated Hours to Complete”
-    - They cannot revise estimated hours once sprint starts
-    - 1 story point mean 8 hours
-- Is properly reviewed by at least two random people in the team before going to “Done”
-- Have actual time logged
-
-### Golden metrics
-- Average team burn down rate per day and per sprint
-    - Number of story point in the “Done” lane / Total story points
-- Average each person burn down rate per day and per sprint
-    - Number of story point in the “Done” lane / Total story points of that person
-- Average new card spawn within the sprint. (Tell us whether we plan well)
-- Average time spent per card. (Tell us the quality of cards)
-- Average go-back-from-review rate (Tell us our quality of development)
 
 ### Every day before 12 am, report inside the Team Lead channel
 - what you did yesterday
