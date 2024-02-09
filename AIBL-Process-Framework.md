@@ -28,6 +28,7 @@
 - Average new card spawn within the sprint. (Tell us whether we plan well)
 - Average actual time spent per card. (Tell us the quality of cards)
 - Average go-back-from-review rate (Tell us our quality of development)
+    - Number of cards that move from review to in progress / total cards in the review lane
 
 ## Current Priorities
 - ESG Report 1st;  Model Building 1st; ChatData 2nd
