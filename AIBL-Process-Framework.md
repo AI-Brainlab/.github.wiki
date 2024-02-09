@@ -60,7 +60,7 @@
 
 Start logging time from today - do “mindful” working - work smart, not only work hard
 
-### Every day before 12 am, report inside the Team Lead channel
+### Every day before 12 pm, report inside the Team Lead channel
 - what you did yesterday
 - What you will do today (if you will not work today, just say so)
 - Any obstacles
