@@ -41,7 +41,7 @@
 
 Start logging time from today - do “mindful” working - work smart, not only work hard
 
-### QAP: 
+### QAP
 - Each card has “Done Criteria” and “Estimated Hours to Complete”
     - They cannot revise estimated hours once sprint starts
     - 1 story point mean 8 hours
