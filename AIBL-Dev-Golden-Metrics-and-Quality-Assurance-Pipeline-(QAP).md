@@ -1,5 +1,3 @@
-# AIBL Dev Golden Metrics + AIBL Dev Quality Assurance Pipeline (QAP)
-
 ## Organization
 - Chaky: CEO / CTO / Project Manager
 - Sitthiwat: Business Analyst
