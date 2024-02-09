@@ -67,7 +67,7 @@ Start logging time from today - do “mindful” working - work smart, not only 
 - Golden metrics (only Sitthiwat)
 - Which card did not follow QAP (only Sitthiwat)
 
-###
+### Weekly Scrum Meetings
 - Monday 11am - 11:30
 - Thursday 9am - 9:30 
     - look at the cards together
