@@ -1,14 +1,28 @@
-- ESG Report 1st;  Model Building 1st; ChatData 2nd
+## Urgency and Importance 
+
+| Project            	| Client     	| Urgency 	| Importance 	| Lead           	|
+|--------------------	|------------	|---------	|------------	|----------------	|
+| ESG Report         	| Cho Thavee 	| 🔴       	| 🔴          	| Sitthiwat      	|
+| Model Building     	| -          	| 🔴       	| 🔴          	| Gun            	|
+| ChatData           	| Rsquare    	| 🔴       	| 🔴          	| Gun, Anuj      	|
+| ChatData           	| Tidlor     	| 🟠       	| 🔴          	| Gun, Anuj      	|
+| Scholarly          	| -          	| 🟠       	| 🔴          	| Amanda, Cedric 	|
+| Medical AI         	| Siriraj    	| 🟠       	| 🔴          	| Pirunrat       	|
+| EA Driver          	| EA         	| 🟠       	| 🔴          	| Max Pasit      	|
+| Liveness Detection 	| Rsquare    	| 🟠       	| 🟠          	| Jirasak        	|
+ 
+## To-do Tasks
 - Sitthiwat
     - :heavy_check_mark: ESG person to contact 
     - Come up with mockup
     - Come up with complete business flow
     - Track
-- Cedric / Amanda: Professional looking PDF
+- Cedric / Amanda: 
+   - Professional looking PDF
 - Anuj
     - Facilitate Raknatee for ChatData UI
     - Come up with financial report solution
-        - Very unclear component but we have to do guesswork
+        - Come up with the
     - Help Gun with Rsquare and Tidlor demo
 - Gun
     - ESG report high quality text and images
