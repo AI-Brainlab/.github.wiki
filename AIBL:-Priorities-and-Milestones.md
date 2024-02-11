@@ -14,16 +14,17 @@
 ## Milestones
 
 Note: Based on **6-months** development cycle.
+Note: Requirement Analysis 🗒️ | Pitch 🎵 | Sign contract ✏️ | Beta for internal testing 1️⃣ | First Public Release 2️⃣ 
 
 | Months                 	| 1 	| 2              	| 3                 	| 4    	| 5 	| 6                	| 7 	| 8 	| 9       	| 10 	| 11 	| 12                 	|
 |------------------------	|---	|----------------	|-------------------	|------	|---	|------------------	|---	|---	|---------	|----	|----	|--------------------	|
-| **ESG Reporting Tool** 	|   	| RE: Cho Thavee 	| Pitch: Cho Thavee 	|      	|   	| ESG Beta         	|   	|   	| Testing 	|    	|    	| ESG Public         	|
-| **ChatData**           	|   	| RE: Rsquare    	| Pitch: Rsquare    	| Sign 	|   	| AI Teacher Beta  	|   	|   	| Testing 	|    	|    	| AI Teacher Public  	|
-| **ChatData**           	|   	| RE: Tidlor     	| Pitch: Tidlor     	| Sign 	|   	| Lending Bot Beta 	|   	|   	| Testing 	|    	|    	| Lending Bot Public 	|
+| **ESG Reporting Tool** 	|   	| 🗒️	| 🎵 	|      	|   	| ESG 1️⃣         	|   	|   	| Testing 	|    	|    	| ESG 2️⃣         	|
+| **ChatData**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| AI Teacher 1️⃣  	|   	|   	| Testing 	|    	|    	| AI Teacher 2️⃣  	|
+| **ChatData**           	|   	| 🗒️     	| 🎵     	| ✏️ 	|   	| Lending Bot 1️⃣ 	|   	|   	| Testing 	|    	|    	| Lending Bot 2️⃣ 	|
 | **Medical AI**         	|   	|                	|                   	|      	|   	|                  	|   	|   	|         	|    	|    	|                    	|
-| **Scholarly**          	|   	|                	|                   	|      	|   	| Scholarly beta   	|   	|   	| Testing 	|    	|    	| Scholarly Public   	|
-| **EA Driver**          	|   	| RE: EA         	| Pitch: EA         	| Sign 	|   	| EA Driver Beta   	|   	|   	| Testing 	|    	|    	| EA Driver Public   	|
-| **Liveness**           	|   	| RE: Rsquare    	| Pitch: Rsquare    	| Sign 	|   	| Liveness Beta    	|   	|   	| Testing 	|    	|    	| Liveness Public    	|
+| **Scholarly**          	|   	|                	|                   	|      	|   	| Scholarly 1️⃣   	|   	|   	| Testing 	|    	|    	| Scholarly 2️⃣   	|
+| **EA Driver**          	|   	| 🗒️         	| 🎵         	| ✏️ 	|   	| EA Driver 1️⃣   	|   	|   	| Testing 	|    	|    	| EA Driver 2️⃣   	|
+| **Liveness**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| Liveness 1️⃣    	|   	|   	| Testing 	|    	|    	| Liveness 2️⃣    	|
 | **Model Roadmap**      	|   	|                	|                   	|      	|   	|                  	|   	|   	|         	|    	|    	|                    	|
 ## To-do Tasks
 - Sitthiwat
