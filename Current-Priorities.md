@@ -28,5 +28,5 @@
     - R square demo & Tidlor demo
 - Jo
     - PDPA
-    - Work on "Accelerated Training Infrastructure" Project
+    - Work on "**Accelerated Training Infrastructure**" Project
     - ESG Reporting Tool, ChatData, Scholarly, Medical AI Architecture
