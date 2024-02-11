@@ -48,6 +48,9 @@
 1. Sprint Planning
 - PM explains the sprint goals (30 mins)
 - Dev creates cards with "Done" criteria and estimate time (1 hour)
+  - Full-time (~224 hours)
+  - Part-time (~112 hours)
+  - Interns (depends on supervisor)
 - Look at each card together (1 hour)
 
 2. Every day before 12 pm, report inside the #daily-report channel
