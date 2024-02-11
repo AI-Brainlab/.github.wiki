@@ -81,5 +81,6 @@ Round robin to each of you
 
 7. **Monthly 1-on-1 with CEO**
 - How is your life doing?
-- What are you current doing it?
-- Any problems / person and any help required?
+- What are you current doing?
+- Any problems and any help required?
+- Any suggestions to the company?
