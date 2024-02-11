@@ -14,7 +14,7 @@
 
 **Note 1**: _Main role_ refers to the cross-sectional role you contribute to the every project.
 
-**Note 2**: Product CEOs refer to major leaders that prioritize features, design mockups, and drive the product development.  But of course, every new features need to be challenged by all dev leads including myself in the company.
+**Note 2**: _Product CEOs_ refer to major leaders that prioritize features, design mockups, and drive the product development.  But of course, every new features need to be challenged by all dev leads including myself in the company.
 
 ## Core Values
 - **Accountability** - "_I take ownership of this task_"
