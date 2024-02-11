@@ -73,6 +73,7 @@
 - Ideally, 90-95% of cards should be in the Done lane
 
 6. **Sprint Retrospective**
+
 Round robin to each of you
 - _What went well_
 - _What didn't went well?_
