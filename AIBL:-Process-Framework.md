@@ -17,13 +17,6 @@
 **Note 2**: _Product CEOs_ refer to major leaders that prioritize features, design mockups, and drive the product development.  But of course, every new features need to be challenged by all dev leads including myself in the company.
 
 ## Core Values
-- **Accountability** - "_I take ownership of this task_"
-- **Embrace Failures and Experimentation** - "_People who fail 10 times is smarter than people who don't._"
-- **Open Communication** - "_It does not matter who is right or wrong; it matters we do the right thing_"
-- **Life-Long Learning and Self-Development** - "_Every day I must be better than yesterday_"
-- **Take Initiatives** - "_We hire people to tell us how to do things; not otherwise._"
-- **Don't Settle for Mediocrity** - "_Nothing is good enough._"
-- **5-steps ahead** - "_Be 4 to 5 steps ahead of the industry.  Create the future, not predict the future._"
 
 ## QAP
 - Each card has **Done Criteria** and **Estimated Hours to Complete**
@@ -35,14 +28,7 @@
 - Have actual time logged
 
 ## Golden metrics
-- Average team burn down rate per day and per sprint
-    - Number of story point in the “Done” lane / Total story points
-- Average each person burn down rate per day and per sprint
-    - Number of story point in the “Done” lane / Total story points of that person
-- Average new card spawn within the sprint
-- Average actual time spent per card
-- Average go-back-from-review rate
-    - Number of cards that move from review to in progress / total cards in the review lane
+
 
 ## Process
 
