@@ -8,8 +8,8 @@
 | ChatData           	| Tidlor     	| 🟠       	| 🔴          	| Gun, Anuj      	|
 | Scholarly          	| -          	| 🟠       	| 🔴          	| Amanda, Cedric 	|
 | Medical AI         	| Siriraj    	| 🟠       	| 🔴          	| Pirunrat       	|
-| EA Driver          	| EA         	| 🟠       	| 🔴          	| Max Pasit      	|
-| Liveness Detection 	| Rsquare    	| 🟠       	| 🟠          	| Jirasak        	|
+| EA Driver          	| EA         	| 🟠       	| 🔴          	| Max Pasit (Outsourced)     	|
+| Liveness Detection 	| Rsquare    	| 🟠       	| 🟠          	| Jirasak (Outsourced)       	|
 
 ## Milestones
 | Months                 	| 1 	| 2 	| 3                            	| 4 	| 5             	| 6                                   	| 7 	| 8                        	| 9              	| 10 	| 11 	| 12                           	|
