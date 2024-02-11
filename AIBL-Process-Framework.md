@@ -1,15 +1,27 @@
 ## Organization
-- Chaky: CEO / CTO / Project Manager
-- Sitthiwat: Business Analyst
-    - Help CEO track, and analyze golden metrics
-    - Enforce QAP
-    - Requirement Engineering:  Business Flow; Mockup; Pitching
-- Amanda / Cedric:  Frontend DevOps
-- Anuj:  Backend DevOps
-- Gun:  AI Scientist
-- Jo:  System Analyst 
-    - Architectures
-    - Infrastructures
+
+|    | Name      | Main Role             | Product CEOs / PO  |
+|----|-----------|-----------------------|--------------------|
+| 1. | Chaky     | PM                    | -                  |
+| 2. | Sitthiwat | PM                    | ESG Reporting Tool |
+| 3. | Anuj      | Backend DevOps        | ChatData           |
+| 4. | Gun       | AI Scientist          | ChatData           |
+| 5. | Amanda    | Frontend DevOps       | Scholarly          |
+| 6. | Cedric    | Frontend DevOps       | Scholarly          |
+| 7. | Jo        | Software Architect    | -                  |
+| 8. | Pirunrat  | -                     | Medical AI         |
+
+Note 1: _Main role_ refers to the cross-sectional role you contribute to the every project.
+Note 2: Product CEOs refer to major leaders that prioritize features, design mockups, and drive the product development.  But of course, every new features need to be challenged by all dev leads including myself in the company.
+
+## Core Values
+- **Accountability** - "_I am responsible and take ownership of this task_"
+- **Embrace Failures and Experimentation** - "_People who fail 10 times is smarter than people who never fail_"
+- **Open Communication** - "_It does not matter who is right or wrong; but it matters we do the right thing_"
+- **Life-Long Learning and Self-Development** - "_Every day I must be better than yesterday_"
+- **Take Initiatives** - "_We hire people who tells us how to do things; not people whom we tell us what they need to do_"
+- **Don't Settle for Mediocrity** - "_Fall in love with what you do; never stop questioning; and don't settle for mediocrity_"
+- **5-steps ahead** - "_We should always be 4 to 5 steps ahead of the industry.  Create the future, not predict the future."
 
 ## QAP
 - Each card has “Done Criteria” and “Estimated Hours to Complete”
@@ -25,60 +37,38 @@
     - Number of story point in the “Done” lane / Total story points
 - Average each person burn down rate per day and per sprint
     - Number of story point in the “Done” lane / Total story points of that person
-- Average new card spawn within the sprint. (Tell us whether we plan well)
-- Average actual time spent per card. (Tell us the quality of cards)
-- Average go-back-from-review rate (Tell us our quality of development)
+- Average new card spawn within the sprint
+- Average actual time spent per card
+- Average go-back-from-review rate
     - Number of cards that move from review to in progress / total cards in the review lane
 
-## Current Priorities
-- ESG Report 1st;  Model Building 1st; ChatData 2nd
-- Sitthiwat
-    - ESG person to contact
-    - Come up with mockup
-    - Come up with complete business flow
-    - Track
-- Cedric / Amanda: Professional looking PDF
-- Anuj
-    - Facilitate Raknatee for ChatData UI
-    - Come up with financial report solution
-        - Very unclear component but we have to do guesswork
-    - Help Gun with Rsquare and Tidlor demo
-- Gun
-    - ESG report high quality text and images
-        - No one review this
-    - R square demo
-    - Tidlor demo
-    - Models roadmap —- the most important IP
-        - Jo must put priorities here to support it to happen
-- Jo
-    - PDPA
-    - Training Model Architecture
-    - ESG Report Architecture
-    - Long term plan of architecture
+## Process
 
-## Process Revision
+1. Sprint Planning
+- PM explains the sprint goals (30 mins)
+- Dev creates cards with "Done" criteria and estimate time (1 hour)
+- Look at each card together (1 hour)
 
-Start logging time from today - do “mindful” working - work smart, not only work hard
-
-### Every day before 12 pm, report inside the Team Lead channel
+2. Every day before 12 pm, report inside the #daily-report channel
 - what you did yesterday
 - What you will do today (if you will not work today, just say so)
 - Any obstacles
 - Golden metrics (only Sitthiwat)
 - Which card did not follow QAP (only Sitthiwat)
 
-### Weekly Scrum Meetings
+3. Log actual time
+
+4. Weekly Scrum Meetings
 - Monday 11am - 11:30
 - Thursday 9am - 9:30 
     - look at the cards together
     - Update priorities if any
 
-### Sprint End - Demo
+5. Sprint End - Demo
 - Ideally, 90-95% of cards should be in the Done lane
 
-### Sprint Retrospective
-
-### Sprint Planning - Date tentative
-- Explain the tasks
-- Make cards
-
+6. Sprint Retrospective
+Round robin to each of you
+- _What went well_
+- _What didn't went well?_
+- _What can be improved?_
