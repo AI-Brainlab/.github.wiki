@@ -11,8 +11,9 @@
 | 7. | Jo        | Software Architect    | -                  |
 | 8. | Pirunrat  | -                     | Medical AI         |
 
-Note 1: _Main role_ refers to the cross-sectional role you contribute to the every project.
-Note 2: Product CEOs refer to major leaders that prioritize features, design mockups, and drive the product development.  But of course, every new features need to be challenged by all dev leads including myself in the company.
+**Note 1**: _Main role_ refers to the cross-sectional role you contribute to the every project.
+
+**Note 2**: Product CEOs refer to major leaders that prioritize features, design mockups, and drive the product development.  But of course, every new features need to be challenged by all dev leads including myself in the company.
 
 ## Core Values
 - **Accountability** - "_I am responsible and take ownership of this task_"
@@ -24,7 +25,7 @@ Note 2: Product CEOs refer to major leaders that prioritize features, design moc
 - **5-steps ahead** - "_We should always be 4 to 5 steps ahead of the industry.  Create the future, not predict the future."
 
 ## QAP
-- Each card has “Done Criteria” and “Estimated Hours to Complete”
+- Each card has **Done Criteria** and **Estimated Hours to Complete**
     - They cannot revise estimated hours once sprint starts
     - 1 story point mean 8 hours
 - Is properly reviewed by at least two random people in the team before going to “Done”
