@@ -46,7 +46,7 @@
 
 ## Process
 
-1. Sprint Planning
+1. **Sprint Planning**
 - PM explains the sprint goals (30 mins)
 - Dev creates cards with "Done" criteria and estimate time (1 hour)
   - Full-time (~224 hours)
@@ -54,25 +54,25 @@
   - Interns (depends on supervisor)
 - Look at each card together (1 hour)
 
-2. Every day before 12 pm, report inside the #daily-report channel
+2. **Every day before 12 pm, report inside the #daily-report channel**
 - What you did yesterday
 - What you will do today (if you will not work today, just say so)
 - Any obstacles
 - Golden metrics (only Sitthiwat)
 - Which card did not follow QAP (only Sitthiwat)
 
-3. Log actual time
+3. **Log actual time**
 
-4. Weekly Scrum Meetings
+4. **Weekly Scrum Meetings**
 - Monday 11am - 11:30
 - Thursday 9am - 9:30 
     - look at the cards together
     - Update priorities if any
 
-5. Sprint End - Demo
+5. **Sprint End - Demo**
 - Ideally, 90-95% of cards should be in the Done lane
 
-6. Sprint Retrospective
+6. **Sprint Retrospective**
 Round robin to each of you
 - _What went well_
 - _What didn't went well?_
