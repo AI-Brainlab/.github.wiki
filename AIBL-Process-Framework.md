@@ -55,7 +55,7 @@
 - Look at each card together (1 hour)
 
 2. Every day before 12 pm, report inside the #daily-report channel
-- what you did yesterday
+- What you did yesterday
 - What you will do today (if you will not work today, just say so)
 - Any obstacles
 - Golden metrics (only Sitthiwat)
