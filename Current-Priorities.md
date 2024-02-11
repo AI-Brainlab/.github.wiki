@@ -1,6 +1,6 @@
 - ESG Report 1st;  Model Building 1st; ChatData 2nd
 - Sitthiwat
-    - [x] ESG person to contact 
+    - :heavy_check_mark: ESG person to contact 
     - Come up with mockup
     - Come up with complete business flow
     - Track
