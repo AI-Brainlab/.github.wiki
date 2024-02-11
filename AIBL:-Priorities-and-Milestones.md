@@ -14,13 +14,13 @@
 ## Milestones
 | Months                 	| 1 	| 2 	| 3                            	| 4 	| 5             	| 6                                   	| 7 	| 8                        	| 9              	| 10 	| 11 	| 12                           	|
 |------------------------	|---	|---	|------------------------------	|---	|---------------	|-------------------------------------	|---	|--------------------------	|----------------	|----	|----	|------------------------------	|
-| **ESG Reporting Tool** 	|   	|   	| Present to CEO of Cho Thavee 	|   	|               	| Release ESG beta                    	|   	|                          	| Release ESG v1 	|    	|    	|                              	|
-| **ChatData**           	|   	|   	| Present first POC to Rsquare 	|   	| Sign Contract 	|                                     	|   	| Release AI Teacher beta  	|                	|    	|    	| Release AI Teacher v1.       	|
-| **ChatData**           	|   	|   	| Present first POC to Tidlor  	|   	| Sign Contract 	|                                     	|   	| Release Leading Bot beta 	|                	|    	|    	| Release Leading Bot beta v1. 	|
+| **ESG Reporting Tool** 	|   	|   	| Pitch: CEO Cho Thavee 	|   	|               	| ESG beta                    	|   	|                          	| ESG v1 	|    	|    	|                              	|
+| **ChatData**           	|   	|   	| Pitch POC: Rsquare 	|   	| Sign Contract 	|                                     	|   	| AI Teacher beta  	|                	|    	|    	| AI Teacher v1.       	|
+| **ChatData**           	|   	|   	| Pitch POC: Tidlor  	|   	| Sign Contract 	|                                     	|   	| Lending Bot beta 	|                	|    	|    	| Lending Bot v1. 	|
 | **Medical AI**         	|   	|   	|                              	|   	|               	|                                     	|   	|                          	|                	|    	|    	|                              	|
-| **Scholarly**          	|   	|   	|                              	|   	|               	| Release Scholarly beta to the world 	|   	|                          	|                	|    	|    	| Release Leading Bot beta     	|
-| **EA Driver**          	|   	|   	| Present first POC to EA      	|   	| Sign Contract 	|                                     	|   	| Release EA Driver beta   	|                	|    	|    	| Release EA Driver v1.        	|
-| **Liveness**           	|   	|   	| Present first POC to Rsquare 	|   	| Sign Contract 	|                                     	|   	| Release Liveness beta    	|                	|    	|    	| Release Liveness v1.         	|
+| **Scholarly**          	|   	|   	|                              	|   	|               	| Scholarly beta 	|   	|                          	| Scholarly internal testing             	|    	|    	| Scholarly public release     	|
+| **EA Driver**          	|   	|   	| Pitch POC: EA      	|   	| Sign Contract 	|                                     	|   	| EA Driver beta   	|                	|    	|    	| EA Driver v1.        	|
+| **Liveness**           	|   	|   	| Pitch POC: Rsquare 	|   	| Sign Contract 	|                                     	|   	| Liveness beta    	|                	|    	|    	| Liveness v1.         	|
 | **Model Roadmap**      	|   	|   	|                              	|   	|               	|                                     	|   	|                          	|                	|    	|    	|                              	|
 
 ## To-do Tasks
