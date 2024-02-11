@@ -12,17 +12,19 @@
 | Liveness Detection 	| Rsquare    	| 🟠       	| 🟠          	| Jirasak (Outsourced)       	|
 
 ## Milestones
-| Months                 	| 1 	| 2 	| 3                            	| 4 	| 5             	| 6                                   	| 7 	| 8                        	| 9              	| 10 	| 11 	| 12                           	|
-|------------------------	|---	|---	|------------------------------	|---	|---------------	|-------------------------------------	|---	|--------------------------	|----------------	|----	|----	|------------------------------	|
-| **ESG Reporting Tool** 	|   	|   	| Pitch: CEO Cho Thavee 	|   	|               	| ESG beta                    	|   	|                          	| ESG v1 	|    	|    	|                              	|
-| **ChatData**           	|   	|   	| Pitch POC: Rsquare 	|   	| Sign Contract 	|                                     	|   	| AI Teacher beta  	|                	|    	|    	| AI Teacher v1.       	|
-| **ChatData**           	|   	|   	| Pitch POC: Tidlor  	|   	| Sign Contract 	|                                     	|   	| Lending Bot beta 	|                	|    	|    	| Lending Bot v1. 	|
-| **Medical AI**         	|   	|   	|                              	|   	|               	|                                     	|   	|                          	|                	|    	|    	|                              	|
-| **Scholarly**          	|   	|   	|                              	|   	|               	| Scholarly beta 	|   	|                          	| Scholarly internal testing             	|    	|    	| Scholarly public release     	|
-| **EA Driver**          	|   	|   	| Pitch POC: EA      	|   	| Sign Contract 	|                                     	|   	| EA Driver beta   	|                	|    	|    	| EA Driver v1.        	|
-| **Liveness**           	|   	|   	| Pitch POC: Rsquare 	|   	| Sign Contract 	|                                     	|   	| Liveness beta    	|                	|    	|    	| Liveness v1.         	|
-| **Model Roadmap**      	|   	|   	|                              	|   	|               	|                                     	|   	|                          	|                	|    	|    	|                              	|
 
+Note: Based on **6-months** development cycle.
+
+| Months                 	| 1 	| 2              	| 3                 	| 4    	| 5 	| 6                	| 7 	| 8 	| 9       	| 10 	| 11 	| 12                 	|
+|------------------------	|---	|----------------	|-------------------	|------	|---	|------------------	|---	|---	|---------	|----	|----	|--------------------	|
+| **ESG Reporting Tool** 	|   	| RE: Cho Thavee 	| Pitch: Cho Thavee 	|      	|   	| ESG Beta         	|   	|   	| Testing 	|    	|    	| ESG Public         	|
+| **ChatData**           	|   	| RE: Rsquare    	| Pitch: Rsquare    	| Sign 	|   	| AI Teacher Beta  	|   	|   	| Testing 	|    	|    	| AI Teacher Public  	|
+| **ChatData**           	|   	| RE: Tidlor     	| Pitch: Tidlor     	| Sign 	|   	| Lending Bot Beta 	|   	|   	| Testing 	|    	|    	| Lending Bot Public 	|
+| **Medical AI**         	|   	|                	|                   	|      	|   	|                  	|   	|   	|         	|    	|    	|                    	|
+| **Scholarly**          	|   	|                	|                   	|      	|   	| Scholarly beta   	|   	|   	| Testing 	|    	|    	| Scholarly Public   	|
+| **EA Driver**          	|   	| RE: EA         	| Pitch: EA         	| Sign 	|   	| EA Driver Beta   	|   	|   	| Testing 	|    	|    	| EA Driver Public   	|
+| **Liveness**           	|   	| RE: Rsquare    	| Pitch: Rsquare    	| Sign 	|   	| Liveness Beta    	|   	|   	| Testing 	|    	|    	| Liveness Public    	|
+| **Model Roadmap**      	|   	|                	|                   	|      	|   	|                  	|   	|   	|         	|    	|    	|                    	|
 ## To-do Tasks
 - Sitthiwat
     - :heavy_check_mark: ESG person to contact 
