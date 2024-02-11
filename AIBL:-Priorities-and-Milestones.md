@@ -14,6 +14,7 @@
 ## Milestones
 
 Note: Based on **6-months** development cycle.
+
 Note: Requirement Analysis 🗒️ | Pitch 🎵 | Sign contract ✏️ | Beta for internal testing 1️⃣ | First Public Release 2️⃣ 
 
 | Months                 	| 1 	| 2              	| 3                 	| 4    	| 5 	| 6                	| 7 	| 8 	| 9       	| 10 	| 11 	| 12                 	|
