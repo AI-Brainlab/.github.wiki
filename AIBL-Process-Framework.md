@@ -16,13 +16,13 @@
 **Note 2**: Product CEOs refer to major leaders that prioritize features, design mockups, and drive the product development.  But of course, every new features need to be challenged by all dev leads including myself in the company.
 
 ## Core Values
-- **Accountability** - "_I am responsible and take ownership of this task_"
-- **Embrace Failures and Experimentation** - "_People who fail 10 times is smarter than people who never fail_"
-- **Open Communication** - "_It does not matter who is right or wrong; but it matters we do the right thing_"
+- **Accountability** - "_I take ownership of this task_"
+- **Embrace Failures and Experimentation** - "_People who fail 10 times is smarter than people who don't._"
+- **Open Communication** - "_It does not matter who is right or wrong; it matters we do the right thing_"
 - **Life-Long Learning and Self-Development** - "_Every day I must be better than yesterday_"
-- **Take Initiatives** - "_We hire people who tells us how to do things; not people whom we tell us what they need to do_"
-- **Don't Settle for Mediocrity** - "_Fall in love with what you do; never stop questioning; and don't settle for mediocrity_"
-- **5-steps ahead** - "_We should always be 4 to 5 steps ahead of the industry.  Create the future, not predict the future."
+- **Take Initiatives** - "_We hire people to tell us how to do things; not otherwise._"
+- **Don't Settle for Mediocrity** - "_Nothing is good enough._"
+- **5-steps ahead** - "_Be 4 to 5 steps ahead of the industry.  Create the future, not predict the future._"
 
 ## QAP
 - Each card has **Done Criteria** and **Estimated Hours to Complete**
