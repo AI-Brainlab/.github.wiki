@@ -78,3 +78,8 @@ Round robin to each of you
 - _What went well_
 - _What didn't went well?_
 - _What can be improved?_
+
+7. **Monthly 1-on-1 with CEO**
+- How is your life doing?
+- What are you current doing it?
+- Any problems / person and any help required?
