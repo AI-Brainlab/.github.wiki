@@ -3,7 +3,7 @@
 |    | Name      | Main Role             | Product CEOs / PO  | Total Monthly-Hours Capacity |
 |----|-----------|-----------------------|--------------------|------------------------------|
 | 1. | Chaky     | PM                    | -                  | -                            |
-| 2. | Sitthiwat | PM                    | ESG Reporting Tool | 112                          | 
+| 2. | Sitthiwat | PM / Business Analysts| ESG Reporting Tool | 112                          | 
 | 3. | Anuj      | Backend DevOps        | ChatData           | 112                          |
 | 4. | Gun       | AI Scientist          | ChatData           | 112                          |
 | 5. | Amanda    | Frontend DevOps       | Scholarly          | 224                          |
