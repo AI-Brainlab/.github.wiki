@@ -14,25 +14,19 @@
 ## To-do Tasks
 - Sitthiwat
     - :heavy_check_mark: ESG person to contact 
-    - Come up with mockup
-    - Come up with complete business flow
-    - Track
+    - Come up with complete mockup for ESG Reporting Tool
 - Cedric / Amanda: 
-   - Professional looking PDF
+    - Professional looking PDF
+    - Identify key features to develop for Scholarly
 - Anuj
     - Facilitate Raknatee for ChatData UI
     - Come up with financial report solution
-        - Come up with the
-    - Help Gun with Rsquare and Tidlor demo
+    - R square demo & Tidlor demo
 - Gun
-    - ESG report high quality text and images
-        - No one review this
-    - R square demo
-    - Tidlor demo
-    - Models roadmap —- the most important IP
-        - Jo must put priorities here to support it to happen
+    - Generate high quality text and images for ESG report
+    - Follow our models roadmap
+    - R square demo & Tidlor demo
 - Jo
     - PDPA
-    - Training Model Architecture
-    - ESG Report Architecture
-    - Long term plan of architecture
+    - Work on "Accelerated Training Infrastructure" Project
+    - ESG Reporting Tool, ChatData, Scholarly, Medical AI Architecture
