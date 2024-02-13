@@ -5,11 +5,11 @@
 | ESG Report         	| Cho Thavee 	| 🔴       	| 🔴          	| Sitthiwat      	|
 | Model Roadmap     	| -          	| 🔴       	| 🔴          	| Gun            	|
 | ChatData - AI Teacher | Rsquare    	| 🔴       	| 🔴          	| Gun, Anuj      	|
-| ChatData - Lending Bot| Tidlor     	| 🟠       	| 🔴          	| Gun, Anuj      	|
+| ChatData - Lending Bot| Tidlor     	| 🔴       	| 🔴          	| Gun, Anuj      	|
 | Scholarly          	| -          	| 🟠       	| 🔴          	| Amanda, Cedric 	|
 | Medical AI         	| Siriraj    	| 🟠       	| 🔴          	| Pirunrat       	|
-| EA Driver          	| EA         	| 🟠       	| 🔴          	| Max Pasit (Outsourced)     	|
-| Liveness Detection 	| Rsquare    	| 🟠       	| 🟠          	| Jirasak (Outsourced)       	|
+| EA Driver          	| EA         	| 🔴       	| 🔴          	| Max Pasit (Outsourced)     	|
+| Liveness Detection 	| Rsquare    	| 🔴       	| 🟠          	| Jirasak (Outsourced)       	|
 
 ## Milestones
 
