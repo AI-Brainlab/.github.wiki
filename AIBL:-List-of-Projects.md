@@ -3,9 +3,9 @@
 | Project            	| Partners     	| Urgency 	| Importance 	| Lead           	|
 |--------------------	|------------	|---------	|------------	|----------------	|
 | ESG Report         	| Cho Thavee 	| 🔴       	| 🔴          	| Sitthiwat      	|
-| Model Building     	| -          	| 🔴       	| 🔴          	| Gun            	|
-| ChatData           	| Rsquare    	| 🔴       	| 🔴          	| Gun, Anuj      	|
-| ChatData           	| Tidlor     	| 🟠       	| 🔴          	| Gun, Anuj      	|
+| Model Roadmap     	| -          	| 🔴       	| 🔴          	| Gun            	|
+| ChatData - AI Teacher | Rsquare    	| 🔴       	| 🔴          	| Gun, Anuj      	|
+| ChatData - Lending Bot| Tidlor     	| 🟠       	| 🔴          	| Gun, Anuj      	|
 | Scholarly          	| -          	| 🟠       	| 🔴          	| Amanda, Cedric 	|
 | Medical AI         	| Siriraj    	| 🟠       	| 🔴          	| Pirunrat       	|
 | EA Driver          	| EA         	| 🟠       	| 🔴          	| Max Pasit (Outsourced)     	|
