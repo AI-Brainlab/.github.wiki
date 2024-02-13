@@ -10,6 +10,7 @@
 | Medical AI         	| Siriraj    	| 🟠       	| 🔴          	| Pirunrat       	|
 | EA Driver          	| EA         	| 🔴       	| 🔴          	| Max Pasit (Outsourced)     	|
 | Liveness Detection 	| Rsquare    	| 🔴       	| 🟠          	| Jirasak (Outsourced)       	|
+| Stone Classifier      | PTTEP   	| 🟠       	| 🟠          	| Sandhya (Outsourced)       	|
 
 ## Milestones
 
