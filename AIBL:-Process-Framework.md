@@ -17,23 +17,23 @@
 **Note 2**: _Product CEOs_ refer to major leaders that prioritize features, design mockups, and drive the product development.  But of course, every new features need to be challenged by all dev leads including myself in the company.
 
 ## Core Values
-- **Accountability** - "_I take ownership of this task_"
-- **Embrace Failures and Experimentation** - "_People who fail 10 times is smarter than people who don't._"
-- **Open Communication** - "_It does not matter who is right or wrong; it matters we do the right thing_"
-- **Life-Long Learning and Self-Development** - "_Every day I must be better than yesterday_"
-- **Take Initiatives** - "_We hire people to tell us how to do things; not otherwise._"
-- **Don't Settle for Mediocrity** - "_Nothing is good enough._"
-- **5-steps ahead** - "_Be 4 to 5 steps ahead of the industry.  Create the future, not predict the future._"
-- **Embrace uniqueness** - “_
+1. **Accountability** - "_I take ownership of this task_"
+1. **Embrace Quick Failures and Experimentations** - "_People who fail 10 times is smarter than people who don't._"
+1. **Open Communication** - "_It does not matter who is right or wrong; it matters we do the right thing_"
+1. **Life-Long Learning and Self-Development** - "_Every day I must be better than yesterday_"
+1. **Take Initiatives** - "_We hire people to tell us how to do things; not otherwise._"
+1. **Don't Settle for Mediocrity** - "_Nothing is good enough._"
+1. **5-steps ahead** - "_Be 4 to 5 steps ahead of the industry.  Create the future, not predict the future._"
+1. **Fostering Varied Aspirations** - “_Not only the best coders will flourish here.  We enable a variety of aspirations and ambitions to flourish._"
 
 ## QAP
 - Each card has **Done Criteria** and **Estimated Hours to Complete**
     - They cannot revise estimated hours once sprint starts
     - 1 story point mean 8 hours
-- Is properly reviewed by at least two random people in the team before going to “Done”
+- Is properly reviewed by at least two random people or collectively in the meeting before going to “Done”
     - Convert this into issue and then the reviewers give comment
     - Reviewers SHOULD put this back into in-progress lane
-- Have actual time logged
+- Every "Done" card should have actual time logged
 
 ## Golden metrics
 - Average team burn down rate per day and per sprint
