@@ -19,13 +19,13 @@ Note: Requirement Analysis 🗒️ | Pitch 🎵 | Sign contract ✏️ | Beta fo
 
 | Months                 	| 1 	| 2              	| 3                 	| 4    	| 5 	| 6                	| 7 	| 8 	| 9       	| 10 	| 11 	| 12                 	|
 |------------------------	|---	|----------------	|-------------------	|------	|---	|------------------	|---	|---	|---------	|----	|----	|--------------------	|
-| **ESG Reporting Tool** 	|   	| 🗒️	| 🎵 	|      	|   	| ESG 1️⃣         	|   	|   	| Testing 	|    	|    	| ESG 2️⃣         	|
-| **ChatData**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| AI Teacher 1️⃣  	|   	|   	| Testing 	|    	|    	| AI Teacher 2️⃣  	|
-| **ChatData**           	|   	| 🗒️     	| 🎵     	| ✏️ 	|   	| Lending Bot 1️⃣ 	|   	|   	| Testing 	|    	|    	| Lending Bot 2️⃣ 	|
+| **ESG Reporting Tool** 	|   	| 🗒️	| 🎵 	|      	|   	| ESG 1️⃣         	|   	|   	| 	|    	|    	| ESG 2️⃣         	|
+| **ChatData**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| AI Teacher 1️⃣  	|   	|   	| 	|    	|    	| AI Teacher 2️⃣  	|
+| **ChatData**           	|   	| 🗒️     	| 🎵     	| ✏️ 	|   	| Lending Bot 1️⃣ 	|   	|   	| 	|    	|    	| Lending Bot 2️⃣ 	|
 | **Medical AI**         	|   	|                	|                   	|      	|   	|                  	|   	|   	|         	|    	|    	|                    	|
 | **Scholarly**          	|   	|                	|                   	|      	|   	| Scholarly 1️⃣   	|   	|   	| Testing 	|    	|    	| Scholarly 2️⃣   	|
-| **EA Driver**          	|   	| 🗒️         	| 🎵         	| ✏️ 	|   	| EA Driver 1️⃣   	|   	|   	| Testing 	|    	|    	| EA Driver 2️⃣   	|
-| **Liveness**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| Liveness 1️⃣    	|   	|   	| Testing 	|    	|    	| Liveness 2️⃣    	|
+| **EA Driver**          	|   	| 🗒️         	| 🎵         	| ✏️ 	|   	| EA Driver 1️⃣   	|   	|   	| 	|    	|    	| EA Driver 2️⃣   	|
+| **Liveness**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| Liveness 1️⃣    	|   	|   	| 	|    	|    	| Liveness 2️⃣    	|
 | **Model Roadmap**      	|   	|                	|                   	|      	|   	|                  	|   	|   	|         	|    	|    	|                    	|
 ## To-do Tasks
 - Sitthiwat
