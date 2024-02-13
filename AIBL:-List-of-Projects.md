@@ -1,6 +1,6 @@
 ## Urgency and Importance 
 
-| Project            	| Partners     	| Urgency 	| Importance 	| Lead           	|
+| Project            	| Partners     	| Urgency 	| Importance 	| Product CEOs     	|
 |--------------------	|------------	|---------	|------------	|----------------	|
 | ESG Report         	| Cho Thavee 	| 🔴       	| 🔴          	| Sitthiwat      	|
 | Model Roadmap     	| -          	| 🔴       	| 🔴          	| Gun            	|
