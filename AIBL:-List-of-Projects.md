@@ -12,7 +12,7 @@
 | Liveness Detection 	| Rsquare    	| 🔴       	| 🟠          	| Jirasak (Outsourced)       	|
 | Stone Classifier      | PTTEP   	| 🟠       	| 🟠          	| Sandhya (Outsourced)       	|
 
-## Milestones 
+## 2024 Milestones 
 
 Note: Milestones may be changed based on circumstances.
 
