@@ -7,7 +7,7 @@
 | 3. | Anuj      | Backend DevOps        | ChatData           | 112                          |
 | 4. | Gun       | AI Scientist          | ChatData           | 112                          |
 | 5. | Amanda    | Frontend DevOps       | Scholarly          | 224                          |
-| 6. | Cedric    | Frontend DevOps       | Scholarly          | -                            |
+| 6. | Cedric    | Frontend DevOps       | -                  | -                            |
 | 7. | Jo        | Software Architect    | -                  | 112                          |
 | 8. | Pirunrat  | -                     | Medical AI         | -                            |
 |    |           |                       | Total              | 672 = 84 story points        |
