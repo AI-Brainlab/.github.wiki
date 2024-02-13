@@ -15,17 +15,17 @@
 
 Note: Based on **6-months** development cycle.
 
-Note: Requirement Analysis 🗒️ | Pitch 🎵 | Sign contract ✏️ | Beta for internal testing 1️⃣ | First Public Release 2️⃣ 
+Note: 🗒️ Requirement Analysis  | 🎵 Pitch to partners  | ✏️ Sign contract | 1️⃣ Beta for internal testing  | 2️⃣ Public Release  
 
 | Months                 	| 1 	| 2              	| 3                 	| 4    	| 5 	| 6                	| 7 	| 8 	| 9       	| 10 	| 11 	| 12                 	|
 |------------------------	|---	|----------------	|-------------------	|------	|---	|------------------	|---	|---	|---------	|----	|----	|--------------------	|
-| **ESG Reporting Tool** 	|   	| 🗒️	| 🎵 	|      	|   	| ESG 1️⃣         	|   	|   	| 	|    	|    	| ESG 2️⃣         	|
-| **ChatData**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| AI Teacher 1️⃣  	|   	|   	| 	|    	|    	| AI Teacher 2️⃣  	|
-| **ChatData**           	|   	| 🗒️     	| 🎵     	| ✏️ 	|   	| Lending Bot 1️⃣ 	|   	|   	| 	|    	|    	| Lending Bot 2️⃣ 	|
+| **ESG Reporting Tool** 	|   	| 🗒️	| 🎵 	|      	|   	| 1️⃣         	|   	|   	| 	|    	|    	| 2️⃣         	|
+| **AI Teacher**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| 1️⃣  	|   	|   	| 	|    	|    	| 2️⃣  	|
+| **Lending Bot**           	|   	| 🗒️     	| 🎵     	| ✏️ 	|   	| 1️⃣ 	|   	|   	| 	|    	|    	| Lending Bot 2️⃣ 	|
 | **Medical AI**         	|   	|                	|                   	|      	|   	|                  	|   	|   	|         	|    	|    	|                    	|
-| **Scholarly**          	|   	|                	|                   	|      	|   	| Scholarly 1️⃣   	|   	|   	| Testing 	|    	|    	| Scholarly 2️⃣   	|
-| **EA Driver**          	|   	| 🗒️         	| 🎵         	| ✏️ 	|   	| EA Driver 1️⃣   	|   	|   	| 	|    	|    	| EA Driver 2️⃣   	|
-| **Liveness**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| Liveness 1️⃣    	|   	|   	| 	|    	|    	| Liveness 2️⃣    	|
+| **Scholarly**          	|   	|                	|                   	|      	|   	| 1️⃣   	|   	|   	| 	|    	|    	| Scholarly 2️⃣   	|
+| **EA Driver**          	|   	| 🗒️         	| 🎵         	| ✏️ 	|   	| 1️⃣   	|   	|   	| 	|    	|    	|  2️⃣   	|
+| **Liveness**           	|   	| 🗒️    	| 🎵    	| ✏️ 	|   	| 1️⃣    	|   	|   	| 	|    	|    	| 2️⃣    	|
 | **Model Roadmap**      	|   	|                	|                   	|      	|   	|                  	|   	|   	|         	|    	|    	|                    	|
 ## To-do Tasks
 - Sitthiwat
