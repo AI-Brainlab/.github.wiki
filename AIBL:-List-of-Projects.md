@@ -1,6 +1,6 @@
 ## Urgency and Importance 
 
-| Project            	| Client     	| Urgency 	| Importance 	| Lead           	|
+| Project            	| Partners     	| Urgency 	| Importance 	| Lead           	|
 |--------------------	|------------	|---------	|------------	|----------------	|
 | ESG Report         	| Cho Thavee 	| 🔴       	| 🔴          	| Sitthiwat      	|
 | Model Building     	| -          	| 🔴       	| 🔴          	| Gun            	|
