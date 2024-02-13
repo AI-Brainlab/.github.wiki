@@ -1,4 +1,4 @@
-## Organization
+## Current Members and Role
 
 |    | Name      | Main Role             | Product CEOs / PO  | Total Monthly-Hours Capacity |
 |----|-----------|-----------------------|--------------------|------------------------------|
