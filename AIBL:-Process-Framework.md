@@ -10,7 +10,7 @@
 | 6. | Cedric    | Frontend DevOps       | Scholarly          | -                            |
 | 7. | Jo        | Software Architect    | -                  | 112                          |
 | 8. | Pirunrat  | -                     | Medical AI         | -                            |
-|    |           |                       | Total              | 672                          |
+|    |           |                       | Total              | 672 = 84 story points        |
 
 **Note 1**: _Main role_ refers to the cross-sectional role you contribute to the every project.
 
