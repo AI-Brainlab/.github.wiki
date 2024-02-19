@@ -5,14 +5,14 @@
 | 1. | Raymond   | Executive Chairman    | -                  | -                            |
 | 1. | Sanjeet   | President.            | -                  | -                            |
 | 1. | Chaky     | CEO / CTO / PM        | -                  | -                            |
-| 2. | Sitthiwat | PM / Business Analysts| ESG Reporting Tool | 112                          | 
-| 3. | Anuj      | Backend DevOps        | ChatData           | 112                          |
-| 4. | Gun       | AI Scientist          | ChatData           | 112                          |
-| 5. | Amanda    | Frontend DevOps       | Scholarly          | 224                          |
+| 2. | Sitthiwat | PM / Business Analysts| ESG Reporting Tool | 100                          | 
+| 3. | Anuj      | Backend DevOps        | ChatData           | 100                          |
+| 4. | Gun       | AI Scientist          | ChatData           | 100                          |
+| 5. | Amanda    | Frontend DevOps       | Scholarly          | 200                          |
 | 6. | Cedric    | Frontend DevOps       | -                  | -                            |
-| 7. | Jo        | Software Architect    | -                  | 112                          |
+| 7. | Jo        | Software Architect    | -                  | 100                          |
 | 8. | Pirunrat  | -                     | Medical AI         | -                            |
-|    |           |                       | Total              | 672 = 84 story points        |
+|    |           |                       | Total              | 600 = 75 story points        |
 
 **Note 1**: _Main role_ refers to the cross-sectional role you contribute to the every project.
 
