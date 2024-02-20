@@ -27,5 +27,3 @@ Note: 🗒️ Requirement Analysis  | 🎵 Pitch to partners  | ✏️ Sign cont
 | 6 	| Text2Speech                  	| Script bot            	| May-June 2 months    	|                                        	|                                                          	|                             	|
 | 7 	| Integration LLM  (tentative) 	| Integration model     	| 1 months             	| ProxyTuning/Fusion LLM                 	| Base model specialize model Finetune model openthaigpt7b 	| 3 GPU for base 1 GPU for FT 	|
 
-## Accelerated Training Infrastructure
-TBD
