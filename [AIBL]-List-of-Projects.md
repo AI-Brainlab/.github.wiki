@@ -1,17 +1,3 @@
-## Urgency and Importance 
-
-| Project            	| Partners     	| Urgency 	| Importance 	| Product CEOs     	|
-|--------------------	|------------	|---------	|------------	|----------------	|
-| ESG Report         	| Cho Thavee 	| 🔴       	| 🔴          	| Sitthiwat      	|
-| Model Roadmap     	| -          	| 🔴       	| 🔴          	| Gun            	|
-| ChatData - AI Teacher | Rsquare    	| 🔴       	| 🔴          	| Gun, Anuj      	|
-| ChatData - Lending Bot| Tidlor     	| 🔴       	| 🔴          	| Gun, Anuj      	|
-| Scholarly          	| -          	| 🟠       	| 🔴          	| Amanda, Cedric 	|
-| Medical AI         	| Siriraj    	| 🟠       	| 🔴          	| Pirunrat       	|
-| EA Driver          	| EA         	| 🔴       	| 🔴          	| Max Pasit (Outsourced)     	|
-| Liveness Detection 	| Rsquare    	| 🔴       	| 🟠          	| Jirasak (Outsourced)       	|
-| Stone Classifier      | PTTEP   	| 🟠       	| 🟠          	| Sandhya (Outsourced)       	|
-
 ## 2024 Milestones 
 
 Note: Milestones may be changed based on circumstances.
