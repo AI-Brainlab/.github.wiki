@@ -9,6 +9,11 @@
 1. **Fostering Varied Aspirations** - “_Not only the best coders will flourish here.  We enable a variety of aspirations and ambitions to flourish._"
 1. **Work-Life Balance** - "_We value your time with your family and your personal endeavors outside of work_".
 
+## Culture in actions
+1. No contact (if no urgent) outside working hours 
+1. We encourage people to experiment and fail, instead of blaming or lowering their KPIs
+1. We encourage people to pursue certifications, training program, etc.
+
 ## QAP
 - Each card has **Done Criteria** and **Estimated Hours to Complete**
     - They cannot revise estimated hours once sprint starts
