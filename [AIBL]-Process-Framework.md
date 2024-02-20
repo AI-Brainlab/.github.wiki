@@ -7,6 +7,7 @@
 1. **Don't Settle for Mediocrity** - "_Nothing is good enough._"
 1. **5-steps ahead** - "_Be 4 to 5 steps ahead of the industry.  Create the future, not predict the future._"
 1. **Fostering Varied Aspirations** - “_Not only the best coders will flourish here.  We enable a variety of aspirations and ambitions to flourish._"
+1. **Work-Life Balance** - "_We value your time with your family and your personal endeavors outside of work_".
 
 ## QAP
 - Each card has **Done Criteria** and **Estimated Hours to Complete**
@@ -59,7 +60,6 @@
 
 Round robin to each of you
 - _What went well_
-- _What didn't went well?_
 - _What can be improved?_
 
 7. **Monthly 1-on-1 with CEO**
