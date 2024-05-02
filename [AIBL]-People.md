@@ -19,15 +19,15 @@
 ### Salmate
 |    | Name      | Main Role             | Teams              | Type                         |
 |----|-----------|-----------------------|--------------------|------------------------------|
-| 1. | Akraradet | Full-stack            | Salmate            | Project                      |
-| 1. | Todsavad  | Full-stack            | Salmate            | Project                      |
+| 1. | Akraradet | Full-stack            | Salmate            | Project (may discussed again whether they should be full-timers as Sitthiwat) |
+| 1. | Todsavad  | Full-stack            | Salmate            | Project (may discussed again whether they should be full-timers as Sitthiwat) |                     |
 | 1. | ?         | -                     | Salmate            | Project                      |
 
 ### Medical AI
 |    | Name      | Main Role             | Teams              | Type                         |
 |----|-----------|-----------------------|--------------------|------------------------------|
 | 1. | Jirasak   | Full-stack            | Medical AI         | Full-timers                  |
-| 1. | Sitthiwat | PM / Business Analysts| Medical AI         | Project                      | 
+| 1. | Sitthiwat | PM / Business Analysts| Medical AI         | Full-timers (student rate)   | 
 | 1. | Nathas    | Full-stack            | Medical AI         | Project                      |
 | 1. | Parun     | Full-stack            | Medical AI         | Project                      |
 
