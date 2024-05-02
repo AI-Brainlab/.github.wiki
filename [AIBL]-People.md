@@ -49,5 +49,5 @@
 |    | Name      | Main Role             | Teams              | Type                         |
 |----|-----------|-----------------------|--------------------|------------------------------|
 | 1. | Jirasak   | Full-stack            | EA                 | Full-timers                  |
-| 1. | Max       | Full-stack            | EA                 | Full-timers                  |
+| 1. | Max       | Full-stack            | EA                 | Project                      |
 
