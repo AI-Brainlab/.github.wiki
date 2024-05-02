@@ -4,9 +4,9 @@
 ### Co-founders
 |    | Name      | Main Role             | Teams              | Type                         |
 |----|-----------|-----------------------|--------------------|------------------------------|
-| 1. | Raymond   | Co-founders           | -                  | -                            |
-| 1. | Sanjeet   | Co-founders           | -                  | -                            |
-| 1. | Chaky     | Co-founders           | -                  | -                            |
+| 1. | Raymond   | Co-founders           | -                  | Sales and Marketing          |
+| 1. | Sanjeet   | Co-founders           | -                  | Sales and Marketing          |
+| 1. | Chaky     | Co-founders           | -                  | Sales and Marketing          |
 
 ### ESG
 |    | Name      | Main Role             | Teams              | Type                         |
