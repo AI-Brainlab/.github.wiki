@@ -1,27 +1,44 @@
 ## Current Members and Role
 
-|    | Name      | Main Role             | Product CEOs / PO  | Sprint-Hours Capacity        |
+
+### Co-founders
+|    | Name      | Main Role             | Teams              | Type                         |
 |----|-----------|-----------------------|--------------------|------------------------------|
-| 1. | Raymond   | Executive Chairman    | -                  | -                            |
-| 1. | Sanjeet   | President.            | -                  | -                            |
-| 1. | Chaky     | CEO / CTO / PM        | -                  | -                            |
-| 2. | Sitthiwat | PM / Business Analysts| ESG Reporting Tool | 40                           | 
-| 3. | Anuj      | Backend DevOps        | ChatData           | 40                           |
-| 4. | Gun       | AI Scientist          | ChatData           | 40                           |
-| 5. | Amanda    | Frontend DevOps       | Scholarly          | 80                           |
-| 6. | Cedric    | Frontend DevOps       | -                  | -                            |
-| 7. | Jo        | Software Architect    | -                  | -                            |
-| 8. | Pirunrat  | -                     | Medical AI         | -                            |
+| 1. | Raymond   | Co-founders           | -                  | -                            |
+| 1. | Sanjeet   | Co-founders           | -                  | -                            |
+| 1. | Chaky     | Co-founders           | -                  | -                            |
 
-**Note 1**: _Main role_ refers to the cross-sectional role you contribute to the every project.
+### ESG
+| 1. | Sitthiwat | PM / Business Analysts| ESG                | Full-timers (student rate)   | 
+| 1. | Anuj      | Full-stack            | ESG                | Full-timers                  |
+| 1. | Amanda    | Full-stack            | ESG                | Full-timers                  |
+| 1. | Cedric    | Full-stack            | ESG                | Thesis                       |
 
-**Note 2**: _Product CEOs_ refer to major leaders that prioritize features, design mockups, and drive the product development.  But of course, every new features need to be challenged by everyone in the company.
+### Salmate
+| 1. | Akraradet | Full-stack            | Salmate            | Project                      |
+| 1. | Todsavad  | Scientists            | Salmate            | Project                      |
+| 1. | ?         | -                     | Salmate            | Project                      |
 
-## Outsource
-|     | Name     | Projects                       | 
-|-----|----------|--------------------------------|
-| 1.  | Max      | EA Driver                      |
-| 2.  | Wan      | EA Driver, Liveness, Medical AI| 
-| 3.  | Raknatee | ChatData                       | 
-| 4.  | Amp      | Medical AI                     | 
+### Medical AI
+| 1. | Jirasak   | Full-stack            | Medical AI         | Full-timers                  |
+| 1. | Sitthiwat | PM / Business Analysts| Medical AI         | Project                      | 
+| 1. | Nathas    | Scientists            | Medical AI         | Project                      |
+| 1. | Parun     | Scientists            | Medical AI         | Project                      |
+
+### AI x Tourism
+
+| 1. | Sandhya   | Full-stack            | AI x Tourism       | Project                      |
+| 1. | Pirunrat  | Full-stack            | AI x Tourism       | Project                      | 
+| 1. | Rakshya   | Full-stack            | AI x Tourism       | Project                      |
+| 1. | Parun     | Scientists            | AI x Tourism       | Project                      |
+| 1. | Sitthiwat | PM / Business Analysts| AI x Tourism       | Full-timers (student rate)   | 
+
+### Liveness
+
+| 1. | Jirasak   | Full-stack            | Liveness           | Full-timers                  |
+
+### EA
+
+| 1. | Jirasak   | Full-stack            | EA                 | Full-timers                  |
+| 1. | Max       | Full-stack            | EA                 | Full-timers                  |
 
