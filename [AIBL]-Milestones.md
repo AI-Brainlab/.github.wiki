@@ -1,20 +1,11 @@
 ## 2024 Milestones 
 
-Note: Milestones may be changed based on circumstances.
+* ESG first official testing with users before June.
+* Salmate first official testing with users before June.
+* Medical AI first official release before September.
+* Liveness detection close project by June.
+* EA kickoff - TBD
 
-Note: Based on **6-months** development cycle.
-
-Note: 🗒️ Requirement Analysis  | 🎵 Pitch to partners  | ✏️ Sign contract | 1️⃣ Beta for internal testing  | 2️⃣ Public Release  
-
-| Months                 	| 1 	| 2 	| 3 	| 4 	| 5 	| 6 	| 7 	| 8 	| 9 	| 10 	| 11 	| 12 	|
-|------------------------	|---	|---	|---	|---	|---	|---	|---	|---	|---	|----	|----	|----	|
-| **ESG Reporting Tool** 	|   	| 🗒️ 	| 🎵 	|   	|   	| 1️⃣ 	|   	|   	|   	|    	| 2️⃣  	|    	|
-| **AI Teacher**         	|   	| 🗒️ 	| 🎵 	|   	| ✏️ 	| 1️⃣ 	|   	|   	|   	|    	| 2️⃣  	|    	|
-| **Lending Bot**        	|   	| 🗒️ 	| 🎵 	|   	| ✏️ 	| 1️⃣ 	|   	|   	|   	|    	| 2️⃣ 	|    	|
-| **Medical AI**         	|   	|   	|   	|   	|   	| 1️⃣   	|   	|   	|   	|    	| 2️⃣   	|    	|
-| **Scholarly**          	|   	|   	|   	|   	|   	| 1️⃣ 	|   	|   	|   	|    	| 2️⃣  	|    	|
-| **EA Driver**          	|   	| 🗒️ 	| 🎵 	|   	| ✏️ 	| 1️⃣ 	|   	|   	|   	|    	| 2️⃣  	|    	|
-| **Liveness**           	|   	| 🗒️ 	| 🎵 	|   	| ✏️ 	| 1️⃣ 	|   	|   	|   	|    	| 2️⃣  	|    	|
 
 ## Model Roadmap
 |   	| **Model**                    	| **Purpose**           	| **Timeframe**        	| **Technique**                          	| **Base Model**                                           	| **Remark**                  	|
