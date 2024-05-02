@@ -6,7 +6,7 @@
 |----|-----------|-----------------------|--------------------|------------------------------|
 | 1. | Raymond   | Co-founders           | -                  | Sales and Marketing          |
 | 1. | Sanjeet   | Co-founders           | -                  | Sales and Marketing          |
-| 1. | Chaky     | Co-founders           | -                  | Sales and Marketing          |
+| 1. | Chaky     | Co-founders           | -                  | Technology                   |
 
 ### ESG
 |    | Name      | Main Role             | Teams              | Type                         |
