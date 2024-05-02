@@ -1,3 +1,14 @@
+## Principles for good startups
+1. **Don't bet** - do not work like you are doing lottery ticket
+1. **Don't risk** - do not work on something that is way too risky or untimely
+1. **Don't compete** - be a big fish in a small pond
+1. **10x** - be 10 times better than others in one thing (that matters)
+1. **Plan** - plan ahead 3-6 months but not overly far
+1. **Team** - hire only the best people, not friends.  Be relentless.
+1. **Small** - start with small teams that are agile and self-managed
+1. **Bottom-up** - let the team and devs lead, while executives provide the necessary clarifications.
+1. **One thing** - one people only do one thing
+
 ## Core Values
 1. **Accountability** - "_I take ownership of this task_"
 1. **Embrace Quick Failures and Experimentations** - "_People who fail 10 times is smarter than people who don't._"
@@ -6,19 +17,17 @@
 1. **Take Initiatives** - "_We hire people to tell us how to do things; not otherwise._"
 1. **Don't Settle for Mediocrity** - "_Nothing is good enough._"
 1. **5-steps ahead** - "_Be 4 to 5 steps ahead of the industry.  Create the future, not predict the future._"
-1. **Fostering Varied Aspirations** - “_Not only the best coders will flourish here.  We enable a variety of aspirations and ambitions to flourish._"
-1. **Work-Life Balance** - "_We value your time with your family and your personal endeavors outside of work_".
 
 ## Culture in actions
-1. No contact (if no urgent) outside working hours 
-1. We encourage people to experiment and fail, instead of blaming or lowering their KPIs
-1. We encourage people to pursue certifications, training program, etc.
+1. Encourage people to experiment and fail
+1. Encourage people to pursue certifications, training program, etc.
+1. Developers only develop, create stories, innovate ideas,  but not sales or marketing or presentations.
+1. 3-4 people per product.  
 
 ## QAP
 - Each card has **Done Criteria** and **Estimated Hours to Complete**
     - They cannot revise estimated hours once sprint starts
-    - 1 story point mean 8 hours
-- Is properly reviewed by at least two random people or collectively in the meeting before going to “Done”
+- Is properly reviewed collectively in the meeting before going to “Done”
     - Convert this into issue and then the reviewers give comment
     - Reviewers SHOULD put this back into in-progress lane
 - Every "Done" card should have actual time logged
@@ -36,12 +45,8 @@
 ## Process
 
 1. **Sprint Planning**
-- PM explains the sprint goals (30 mins)
-- Dev creates cards with "Done" criteria and estimate time (1 hour)
-  - Full-time (~224 hours)
-  - Part-time (~112 hours)
-  - Interns (depends on supervisor)
-- Look at each card together (1 hour)
+- Team agrees on the super story (30 mins)
+- Dev creates cards with "Done" criteria and estimate time (on their personal time)
 
 2. **Every day before 12 pm, report inside the #daily-report channel**
 - What you did yesterday
@@ -53,13 +58,10 @@
 3. **Log actual time**
 
 4. **Weekly Scrum Meetings**
-- Monday 11am - 11:30
-- Thursday 9am - 9:30 
-    - look at the cards together
-    - Update priorities if any
+- Set by the team lead
 
 5. **Sprint End - Demo**
-- Ideally, 90-95% of cards should be in the Done lane
+- Ideally, team should prioritize finishing the super story
 
 6. **Sprint Retrospective**
 
